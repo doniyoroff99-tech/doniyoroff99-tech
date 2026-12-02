@@ -1,16 +1,14 @@
-## Hi there 👋
+# Salom, men Ogʻabek 👋
 
-<!--
-**doniyoroff99-tech/doniyoroff99-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Oʻzbekistonlik dasturchi. Hozir **Python backend** yoʻnalishida oʻrganmoqdaman va kelajakda **kiberxavfsizlik** sohasiga oʻtishni rejalashtiryapman.
 
-Here are some ideas to get you started:
+## 🛠 Nima bilan shugʻullanaman
+- Python asoslari va backend (API, maʼlumotlar bazasi)
+- Git va GitHub bilan ishlash
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Maqsadlarim
+- Python backend boʻyicha real loyihalar yaratish
+- Kiberxavfsizlik asoslarini oʻrganish
+
+## 📫 Aloqa
+- Telegram: @Doniyorov616
